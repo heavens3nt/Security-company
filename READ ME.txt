@@ -1,9 +1,0 @@
-MOLWANTWA MULTIPROJECT — ENHANCED SECURITY PHOTO VERSION
-
-1. Extract this ZIP.
-2. Open Molwantwa_Executive_3D_Enhanced_Security.html in Chrome.
-3. The sharper enhanced security-team photo is embedded in the website.
-4. The previous softer/blurry security-team photo is no longer used.
-5. The separate JPG is the same enhanced image used in the Security section.
-
-Note: the enhanced image is AI-restored from the supplied photograph. AI restoration can reconstruct fine details, so use the original source photo for identity-critical or official documentation.
